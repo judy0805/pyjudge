@@ -97,7 +97,7 @@ screenshots/           執行畫面截圖
 ![批次評分](screenshots/batch.png)
 
 ### 示範影片
-[PyJudge 操作示範](https://youtu.be/影片連結)
+[PyJudge 操作示範](https://youtu.be/yups9Gg1hW4)
 
 ## 補充說明
 
