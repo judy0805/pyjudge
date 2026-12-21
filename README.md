@@ -63,8 +63,6 @@ templates/  static/    網頁樣板與樣式
 screenshots/           執行畫面截圖
 ```
 
-重新產生題庫：`python tools/build_bank.py <TQC_python-master 資料夾>`
-
 ## 成果
 
 ### 首頁（90 題）
